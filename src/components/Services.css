@@ -1,0 +1,94 @@
+.services {
+    background-color: var(--light-bg);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.service-category {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border-top: 4px solid var(--primary-color);
+}
+
+.service-category h3 {
+    margin-bottom: 25px;
+    color: var(--secondary-color);
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.service-item {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.service-item:last-child {
+    border-bottom: none;
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 8px;
+}
+
+.service-icon {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    background-color: rgba(26, 187, 234, 0.1);
+    /* Light blue bg based on primary color */
+    padding: 10px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.service-name {
+    font-weight: 600;
+    color: var(--secondary-color);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.service-description {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+    padding-left: 55px;
+    /* Indent to align with text, bypassing icon */
+    margin: 0;
+}
+
+.service-cta {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.btn-link {
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.btn-link:hover {
+    color: var(--secondary-color);
+}
+
+@media (max-width: 600px) {
+    .service-description {
+        padding-left: 0;
+        /* Removing indent on small mobile if needed, but usually looks ok */
+    }
+}

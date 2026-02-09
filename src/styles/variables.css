@@ -1,0 +1,23 @@
+:root {
+  /* Colors - User defined */
+  --primary-color: #1abbea;
+  --secondary-color: #146d7d;
+  --accent-color: #1abbea;
+  --text-color: #333333;
+  --bg-color: #ffffff;
+  --light-bg: #f9f9f9;
+  --footer-bg: #222222;
+  --white: #ffffff;
+
+  /* Fonts */
+  --font-main: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --font-heading: 'Poppins', sans-serif;
+  /* Modern heading font */
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --container-width: 1200px;
+}
