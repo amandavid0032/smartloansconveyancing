@@ -50,10 +50,9 @@ const Footer = () => {
                         <p><FaMapMarkerAlt className="contact-icon" /> Melbourne, VIC</p>
                     </div>
                     <div className="social-icons">
-                        {/* Social placeholders - adjust links as needed */}
-                        <a href="#" className="social-icon"><FaFacebookF /></a>
-                        <a href="#" className="social-icon"><FaInstagram /></a>
-                        <a href="#" className="social-icon"><FaLinkedinIn /></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Facebook"><FaFacebookF /></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Instagram"><FaInstagram /></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="LinkedIn"><FaLinkedinIn /></a>
                     </div>
                 </div>
             </div>

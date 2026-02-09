@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { FaBars, FaTimes } from 'react-icons/fa';
 import './Header.css';
 
+// Logo asset import
+
 import logo from '../assets/logo.png';
 
 const Header = () => {
