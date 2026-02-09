@@ -59,9 +59,6 @@ const Footer = () => {
 
             <div className="footer-bottom">
                 <div className="container">
-                    <div className="disclaimer">
-                        <p>Disclaimer: This page provides general information only and has been prepared without taking into account your objectives, financial situation or needs. We recommend that you consider whether it is appropriate for your circumstances. Subject to lenders terms and conditions, fees and charges and eligibility criteria apply.</p>
-                    </div>
                     <div className="copyright-row">
                         <p>&copy; {new Date().getFullYear()} SMART Loans & Conveyancing. All Rights Reserved.</p>
                     </div>
